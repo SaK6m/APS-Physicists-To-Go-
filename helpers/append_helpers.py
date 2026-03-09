@@ -1,0 +1,115 @@
+def append_unmatched_teacher(teacher, reason_message, unmatched_teacher_hon,
+unmatched_teacher,
+email_unmatched_teacher,
+unmatched_teachers_topic_1,
+unmatched_teachers_topic_2,
+unmatched_teachers_topic_3,
+unmatched_scilvl_1,
+unmatched_scilvl_2,
+unmatched_scilvl_3,
+unmatched_class_time_1,
+unmatched_class_time_2,
+unmatched_class_time_3,
+unmatched_timezone_t,
+unmatched_school_t,
+unmatched_virt_room_t,
+unmatched_comment_t,
+unmatched_location_t,
+reason,teacher_headers):
+    unmatched_teacher_hon.append(teacher[teacher_headers['hon']])
+    unmatched_teacher.append(teacher[teacher_headers['name']])
+    email_unmatched_teacher.append(teacher[teacher_headers['email']])
+    unmatched_teachers_topic_1.append(teacher[teacher_headers['topic_1']])
+    unmatched_teachers_topic_2.append(teacher[teacher_headers['topic_2']])
+    unmatched_teachers_topic_3.append(teacher[teacher_headers['topic_3']])
+    unmatched_scilvl_1.append(teacher[teacher_headers['sci_lvl_1']])
+    unmatched_scilvl_2.append(teacher[teacher_headers['sci_lvl_2']])
+    unmatched_scilvl_3.append(teacher[teacher_headers['sci_lvl_3']])
+    unmatched_class_time_1.append(teacher[teacher_headers['class_time_1']])
+    unmatched_class_time_2.append(teacher[teacher_headers['class_time_2']])
+    unmatched_class_time_3.append(teacher[teacher_headers['class_time_3']])
+    reason.append(reason_message)
+    unmatched_timezone_t.append(teacher[teacher_headers['time_zone']])
+    unmatched_location_t.append(teacher[teacher_headers['state']])
+    unmatched_school_t.append(teacher[teacher_headers['school']])
+    unmatched_virt_room_t.append(teacher[teacher_headers['virt_room']])
+    unmatched_comment_t.append(teacher[teacher_headers['comment']])
+
+def append_matched(
+teacher, physicist, topic, class_time, teachers_hon, 
+physicists_hon, 
+teachers_name,
+teachers_email, 
+physicists_name, 
+physicists_email, 
+common_topic, 
+topic_p, 
+topic_t, 
+timezone_p, 
+timezone_t, 
+school_t, 
+school_p, 
+science_level, 
+location_p, 
+location_t, 
+num_class_t, 
+class_time_t, 
+comment_t, 
+comment_p, 
+virt_room_t, 
+virt_room_p, 
+teacher_headers, physicist_headers):
+    teachers_hon.append(teacher[teacher_headers['hon']])
+    physicists_hon.append(physicist[physicist_headers['hon']])
+    teachers_name.append(teacher[teacher_headers['name']])
+    teachers_email.append(teacher[teacher_headers['email']])
+    physicists_name.append(physicist[physicist_headers['name']])
+    physicists_email.append(physicist[physicist_headers['email']])
+    common_topic.append(topic)
+    topic_p.append(physicist[physicist_headers['topic']])
+    topic_t.append(teacher[teacher_headers['topic_1']])  ########### from teacher but we only need topic 1
+    timezone_p.append(physicist[physicist_headers['time_zone']])
+    timezone_t.append(teacher[teacher_headers['time_zone']])
+    school_t.append(teacher[teacher_headers['school']])
+    school_p.append(physicist[physicist_headers['school']])
+    science_level.append(teacher[teacher_headers['sci_lvl_1']]) ####
+    location_p.append(physicist[physicist_headers['state']])
+    location_t.append(teacher[teacher_headers['state']])
+    num_class_t.append(teacher[teacher_headers['num_classes_1']])
+    class_time_t.append(class_time)
+    comment_t.append(teacher[teacher_headers['comment']])
+    comment_p.append(physicist[physicist_headers['comment']])
+    virt_room_t.append(teacher[teacher_headers['virt_room']])
+    virt_room_p.append(physicist[physicist_headers['virt_room']])
+  
+def append_future(teacher, 
+future_hon,
+future_name,
+future_email,
+future_state,
+future_time_zone,
+future_school,
+future_comment,
+future_virt_room,
+future_topic_2,
+future_topic_3,
+future_scilvl_2,
+future_scilvl_3,
+future_class_time_2,
+future_class_time_3,
+teacher_headers):
+    future_hon.append(teacher[teacher_headers['hon']])
+    future_name.append(teacher[teacher_headers['name']])
+    future_email.append(teacher[teacher_headers['email']])
+    future_state.append(teacher[teacher_headers['state']])
+    future_time_zone.append(teacher[teacher_headers['time_zone']])
+    future_school.append(teacher[teacher_headers['school']])
+    future_comment.append(teacher[teacher_headers['comment']])
+    future_virt_room.append(teacher[teacher_headers['virt_room']])
+    future_topic_2.append(teacher[teacher_headers['topic_2']])
+    future_topic_3.append(teacher[teacher_headers['topic_3']])
+    future_scilvl_2.append(teacher[teacher_headers['sci_lvl_2']])
+    future_scilvl_3.append(teacher[teacher_headers['sci_lvl_3']])
+    future_class_time_2.append(teacher[teacher_headers['class_time_2']])
+    future_class_time_3.append(teacher[teacher_headers['class_time_3']])
+
